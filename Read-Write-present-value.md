@@ -1,3 +1,4 @@
+```
 ### Read AI instance present value
 $ BACNET_IFACE=eth1 BACNET_IP_PORT=47809 ./bin/bacrp 1234 0 0 85 --mac 10.104.0.11:47808
 0.000000
@@ -37,3 +38,4 @@ WriteProperty Acknowledged!
 
 $ BACNET_IFACE=eth1 BACNET_IP_PORT=47809 ./bin/bacrp 1234 1 0 85 --mac 10.104.0.11:47808
 50.810000
+```
