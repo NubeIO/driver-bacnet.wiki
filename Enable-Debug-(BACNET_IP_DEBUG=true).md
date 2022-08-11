@@ -1,0 +1,1 @@
+`g=/data/bacnet-server-driver c=config.yml BACNET_IP_DEBUG=true ./bin/bacserv `
