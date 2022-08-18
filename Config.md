@@ -9,15 +9,16 @@ server_name: My Bacnet Server
 device_id: 2508
 iface: eth0
 
-bi_max: 2
-bo_max: 2
-bv_max: 2
-ai_max: 2
-ao_max: 2
-av_max: 2
+bi_max: 20
+bo_max: 20
+bv_max: 20
+ai_max: 20
+ao_max: 20
+av_max: 20
 
 mqtt:
   broker_ip: 127.0.0.1
   broker_port: 1883
-  debug: true
+  enable: false
+  debug: false
 ```
