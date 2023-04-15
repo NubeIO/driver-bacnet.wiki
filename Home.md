@@ -87,6 +87,31 @@ operational-read-only
 1173
 ```
 
+
+##### get device object list
+
+device id is `1116`
+```
+/bacrp 1116 8 1116 76 
+```
+
+if you get `Segmentation Not Supported` then read by the `index` 
+
+```
+aidan@pop-os-ryan:~/code/helpers/bacnet-stack-bacnet-stack-1.0.0/bin$ ./bacrp 1116 8 1116 76 
+BACnet Abort: Segmentation Not Supported
+aidan@pop-os-ryan:~/code/helpers/bacnet-stack-bacnet-stack-1.0.0/bin$ ./bacrp 1116 8 1116 76 0
+80
+aidan@pop-os-ryan:~/code/helpers/bacnet-stack-bacnet-stack-1.0.0/bin$ ./bacrp 1116 8 1116 76 1
+(device, 1116)
+aidan@pop-os-ryan:~/code/helpers/bacnet-stack-bacnet-stack-1.0.0/bin$ ./bacrp 1116 8 1116 76 2
+(analog-value, 0)
+aidan@pop-os-ryan:~/code/helpers/bacnet-stack-bacnet-stack-1.0.0/bin$ ./bacrp 1116 8 1116 76 3
+(analog-value, 1)
+aidan@pop-os-ryan:~/code/helpers/bacnet-stack-bacnet-stack-1.0.0/bin$ 
+
+
+
 ## Writing string
 Write device name
 ```
