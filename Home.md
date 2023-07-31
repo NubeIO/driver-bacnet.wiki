@@ -8,6 +8,15 @@ Example seting the `iface` and `port`
 BACNET_IFACE=eth1 BACNET_IP_PORT=47809 ./bin/bacrp 1234 2 0 87   --mac 10.104.0.11:47808
 ```
 
+## Example using MQTT client
+```
+mosquitto_pub -h localhost -t bacnet/cmd/whois -m  "{}"
+```
+
+```
+mosquitto_sub -h localhost -t bacnet/# -d
+```
+
 ### To get available device
 ```
 > ./bacwi
